@@ -65,6 +65,8 @@ footer{
 .imagem-empresa, .imagem-objetivos{
     align-items: center;
     display: block;
+    border: 1px solid #FFFFFF;
+    border-radius: 20px;
     
 }
 .quem-somos, .objetivos, .jogos-destaque{
