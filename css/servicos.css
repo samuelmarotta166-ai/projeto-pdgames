@@ -1,0 +1,147 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    COLOR: #fdfdfd;
+    background-color: #0c0b16;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #1d3f9e;
+  display: flex;
+  flex-direction: row;  
+  align-items: center;     
+  padding: 40px;
+  border: 1px solid #FFFFFF;
+   border-bottom-left-radius: 20px;
+   border-bottom-right-radius: 20px;
+}
+main{
+    clear: left;
+    padding-top: 50px;
+}
+footer{
+    clear: left;
+    padding: 100px;
+    border: 1px solid #FFFFFF;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+footer{
+    background-color: #1d3f9e;
+    padding: 50px;
+    text-align: center;
+}
+a.logo-footer:hover{
+width: 200px;
+ transform: scale(1.1);
+    transition: all 0.2s ease-in-out;
+}
+#frase-efeito {
+    padding-bottom: 30px;
+    padding-top: 30px;
+    font-style: italic;
+}
+hr{
+    margin-bottom: 30px;
+}p{
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+h2{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.link-sr:hover{
+    background-color: #1c418f;
+    padding: 7px;
+    transition: all 0.2s ease-in-out;
+    color: #fdfdfd;
+    border-radius: 15px;
+    border: 7px solid #FFFFFF;
+}
+.link-sr{
+    justify-content: center;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 16px;
+    font-weight: 900;
+    align-items: center;
+    width: 150px;
+    margin-left: 30px;
+    display: flex;
+    text-decoration: none;
+    color: rgb(255, 254, 254);
+    padding: 0px;
+}
+.link:hover{
+    background-color: #1d3f9e;
+    padding: 7px;
+    transition: all 0.2s ease-in-out;
+    color: #fdfdfd;
+    border-radius: 15px;
+    border: 7px solid #FFFFFF;
+}
+.link{
+    justify-content: center;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 16px;
+    font-weight: 900;
+    align-items: center;
+    width: 150px;
+    margin-left: 30px;
+    display: flex;
+    text-decoration: none;
+    color: rgb(121, 121, 121);
+    padding: 0px;
+}
+section {
+    margin-bottom: 50px;
+    padding: 20px;
+    background-color: #292951;
+    margin-bottom: 50px;
+     border: 1px solid #FFFFFF;
+   border-radius: 20px;
+}
+.fifa25, .GTAVI, .assassin{
+    display: grid;
+    float: left;
+    margin: 20px;
+    border: 1px solid #020101;
+   border-radius: 5px;
+}
+.produtos{
+    border: 1px solid #FFFFFF;
+   border-radius: 20px;
+   height: 400px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #1B2A49;
+  text-decoration: none;
+  height: 50px;
+  margin-right: 200px;
+}
+
+.logo span {
+  color: #90a9db;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+a.logo{
+width: 200px;
+}
