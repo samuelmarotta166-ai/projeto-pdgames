@@ -151,8 +151,18 @@ height: 70px;
 .historia{
     font-size: 15px;
     padding: 50px;
+    width: 600px;
+    height: 300px;
 }
 .final{
     font-weight: 900;
     text-align: center;
+}
+.historia{
+    display: grid; 
+    float: left; 
+    margin-left: 45px;
+}
+.foto-jogo{
+  
 }
