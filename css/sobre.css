@@ -163,4 +163,8 @@ height: 70px;
     float: left; 
     margin-left: 45px;
 }
-
+img{
+    margin-left: 40px;
+     border: 1px solid #0c0b16;
+    border-radius: 20px;
+}

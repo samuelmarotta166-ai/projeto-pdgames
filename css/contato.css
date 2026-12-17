@@ -93,9 +93,10 @@ section{
      border: 1px solid #FFFFFF;
    border-radius: 20px;
    padding: 15px;
-   height: 300px;
+   height: 400px;
    width: 650px;
 }
+
 form{
     width: 50%;
     
@@ -146,4 +147,11 @@ section{
     display: grid; 
     float: left; 
     margin-left: 45px;
+}
+img{
+    margin-left: 70px;
+    margin-top:50px;
+    border: 1px solid #0c0b16;
+    border-radius: 20px;
+    
 }

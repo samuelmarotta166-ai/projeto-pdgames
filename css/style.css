@@ -189,4 +189,6 @@ h3{
 .GTAVI:hover, .fifa25:hover, .assassin:hover{
     transform: scale(1.1);
     transition: all 0.2s ease-in-out;
+     border: 3px solid #0c0b16;
+    border-radius: 10px;
 }
