@@ -11,6 +11,8 @@ body{
 }
 
 header {
+    width: 100%;
+    position:fixed;
     background-color: #1d3f9e;
   display: flex;
   flex-direction: row;  
@@ -22,7 +24,7 @@ header {
 }
 main{
     clear: left;
-    padding-top: 50px;
+    padding-top: 140px;
 }
 footer{
     clear: left;
@@ -117,8 +119,6 @@ section {
     display: grid;
     float: left;
     margin: 20px;
-    border: 1px solid #020101;
-   border-radius: 5px;
 }
 .produtos{
     border: 1px solid #FFFFFF;
@@ -146,11 +146,19 @@ section {
 a.logo{
 width: 200px;
 }
-.descricao{
-    height: 35px;
+
+.foto{
     float: left;
-    text-align:right;
+    display: grid;
+    align-items: left;
 }
-img{
-    display: block;
+.jogos{
+    width: 100%;
+    display: grid;
+    border: 1px solid #FFFFFF;
+   border-radius: 20px;
+   
+}
+.descricao{
+    font-style: italic;
 }
